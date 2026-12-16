@@ -48,7 +48,7 @@ py -3.11 -m venv .venv
 - **Baseline Smoke Test (`scripts/lab1_smoke.py`):** `master=local[2]`, `rows=10000`, `partitions=2`, 5 nhóm (`0..4`) × 2.000 dòng; lưu tại `reports/lab1/lab1_environment.json`.
 - **Thử nghiệm thay đổi cá nhân:** Đổi số nhóm từ 5 thành 10 (`% 10`), kiểm tra đạt 10 nhóm × 1.000 dòng (`reports/lab1/lab1_smoke_10groups.json`), sau đó khôi phục mã mặc định.
 - **Khảo sát Bike Sharing (`scripts/lab1_explore.py`):** Đọc `data/raw/hour.csv` với `inferSchema=True`, xác nhận 17.544 dòng × 17 cột, thống kê mô tả 4 biến `temp`, `hum`, `windspeed`, `cnt` (`mean(cnt)=143.09`, `min=1`, `max=388`).
-- **Mở rộng E1 (`scripts/lab1_e1_benchmark.py`):** Benchmark 5M dòng (1 warmup + 5 lần đo) cho `local[1]` (`median=0.1375s`) vs `local[2]` (`median=0.1229s`), hệ số tăng tốc `1.119x`; lưu tại `reports/lab1/lab1_e1_benchmark.json` và `reports/lab1/figures/e1_local1_vs_local2.png`.
+- **Mở rộng E1 (`scripts/lab1_e1_benchmark.py`):** Benchmark 15M dòng (1 warmup + 5 lần đo) cho `local[1]` (`median=0.2677s`, CPU JVM `171.8%`, RSS `534.44 MB`) vs `local[2]` (`median=0.1817s`, CPU JVM `231.9%`, RSS `722.47 MB`), hệ số tăng tốc `1.473x`; lưu tại `reports/lab1/lab1_e1_benchmark.json` và `reports/lab1/figures/e1_local1_vs_local2.png`.
 - **Mở rộng E2 (`scripts/lab1_e2_query.py`):** Truy vấn `filter(workingday == 1 & weathersit <= 2)` → `groupBy(hr)` → `orderBy(desc(avg_cnt))`; giờ cao điểm là `17h` (`262.26`), `18h` (`261.64`), thấp nhất là `05h` (`74.21`); toàn bộ 24 giờ khớp kiểm chứng độc lập bằng Python thuần (`PASS`).
 
 ## 5. Hạn chế và phân định đóng góp
