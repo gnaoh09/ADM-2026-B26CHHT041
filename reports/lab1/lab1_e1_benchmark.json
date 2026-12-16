@@ -1,0 +1,48 @@
+{
+  "system": {
+    "os": "Darwin 27.0.0",
+    "machine": "arm64",
+    "cpu_cores_logical": 10,
+    "ram_gb": 24.0,
+    "python": "3.11.13"
+  },
+  "configs": [
+    {
+      "master": "local[1]",
+      "default_parallelism": 1,
+      "shuffle_partitions": 4,
+      "input_partitions": 1,
+      "n_rows": 5000000,
+      "result_rows": 50,
+      "runs_sec": [
+        0.1875,
+        0.1436,
+        0.1375,
+        0.1324,
+        0.1329
+      ],
+      "median_sec": 0.1375,
+      "min_sec": 0.1324,
+      "max_sec": 0.1875
+    },
+    {
+      "master": "local[2]",
+      "default_parallelism": 2,
+      "shuffle_partitions": 4,
+      "input_partitions": 2,
+      "n_rows": 5000000,
+      "result_rows": 50,
+      "runs_sec": [
+        0.1916,
+        0.139,
+        0.1229,
+        0.1116,
+        0.1057
+      ],
+      "median_sec": 0.1229,
+      "min_sec": 0.1057,
+      "max_sec": 0.1916
+    }
+  ],
+  "speedup_local1_over_local2": 1.119
+}

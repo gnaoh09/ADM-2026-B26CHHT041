@@ -1,0 +1,228 @@
+{
+  "query_description": "filter(workingday == 1 & weathersit <= 2) -> groupBy(hr) -> agg(count, avg_cnt, max_cnt, min_cnt, avg_temp) -> orderBy(desc(avg_cnt))",
+  "filtered_row_count": 11451,
+  "results_ordered_by_avg_cnt_desc": [
+    {
+      "hr": 17,
+      "obs_hours": 471,
+      "avg_cnt": 262.26,
+      "max_cnt": 388,
+      "min_cnt": 144,
+      "avg_temp": 0.4917
+    },
+    {
+      "hr": 18,
+      "obs_hours": 473,
+      "avg_cnt": 261.64,
+      "max_cnt": 370,
+      "min_cnt": 152,
+      "avg_temp": 0.4974
+    },
+    {
+      "hr": 7,
+      "obs_hours": 481,
+      "avg_cnt": 260.65,
+      "max_cnt": 363,
+      "min_cnt": 146,
+      "avg_temp": 0.4946
+    },
+    {
+      "hr": 8,
+      "obs_hours": 478,
+      "avg_cnt": 259.12,
+      "max_cnt": 347,
+      "min_cnt": 166,
+      "avg_temp": 0.5005
+    },
+    {
+      "hr": 9,
+      "obs_hours": 474,
+      "avg_cnt": 166.58,
+      "max_cnt": 264,
+      "min_cnt": 71,
+      "avg_temp": 0.4975
+    },
+    {
+      "hr": 13,
+      "obs_hours": 480,
+      "avg_cnt": 166.41,
+      "max_cnt": 266,
+      "min_cnt": 63,
+      "avg_temp": 0.5015
+    },
+    {
+      "hr": 20,
+      "obs_hours": 490,
+      "avg_cnt": 165.82,
+      "max_cnt": 262,
+      "min_cnt": 67,
+      "avg_temp": 0.5028
+    },
+    {
+      "hr": 10,
+      "obs_hours": 479,
+      "avg_cnt": 165.81,
+      "max_cnt": 283,
+      "min_cnt": 59,
+      "avg_temp": 0.4993
+    },
+    {
+      "hr": 12,
+      "obs_hours": 472,
+      "avg_cnt": 165.38,
+      "max_cnt": 255,
+      "min_cnt": 74,
+      "avg_temp": 0.4976
+    },
+    {
+      "hr": 19,
+      "obs_hours": 469,
+      "avg_cnt": 165.06,
+      "max_cnt": 254,
+      "min_cnt": 33,
+      "avg_temp": 0.4987
+    },
+    {
+      "hr": 14,
+      "obs_hours": 488,
+      "avg_cnt": 164.86,
+      "max_cnt": 271,
+      "min_cnt": 52,
+      "avg_temp": 0.4985
+    },
+    {
+      "hr": 15,
+      "obs_hours": 471,
+      "avg_cnt": 164.05,
+      "max_cnt": 271,
+      "min_cnt": 41,
+      "avg_temp": 0.4993
+    },
+    {
+      "hr": 16,
+      "obs_hours": 468,
+      "avg_cnt": 163.99,
+      "max_cnt": 261,
+      "min_cnt": 62,
+      "avg_temp": 0.498
+    },
+    {
+      "hr": 11,
+      "obs_hours": 469,
+      "avg_cnt": 163.85,
+      "max_cnt": 260,
+      "min_cnt": 75,
+      "avg_temp": 0.4951
+    },
+    {
+      "hr": 4,
+      "obs_hours": 476,
+      "avg_cnt": 77.14,
+      "max_cnt": 184,
+      "min_cnt": 1,
+      "avg_temp": 0.4966
+    },
+    {
+      "hr": 0,
+      "obs_hours": 479,
+      "avg_cnt": 76.78,
+      "max_cnt": 176,
+      "min_cnt": 1,
+      "avg_temp": 0.4994
+    },
+    {
+      "hr": 22,
+      "obs_hours": 490,
+      "avg_cnt": 76.41,
+      "max_cnt": 169,
+      "min_cnt": 1,
+      "avg_temp": 0.4939
+    },
+    {
+      "hr": 2,
+      "obs_hours": 475,
+      "avg_cnt": 76.37,
+      "max_cnt": 190,
+      "min_cnt": 1,
+      "avg_temp": 0.4962
+    },
+    {
+      "hr": 6,
+      "obs_hours": 481,
+      "avg_cnt": 76.07,
+      "max_cnt": 176,
+      "min_cnt": 1,
+      "avg_temp": 0.5009
+    },
+    {
+      "hr": 1,
+      "obs_hours": 471,
+      "avg_cnt": 75.19,
+      "max_cnt": 167,
+      "min_cnt": 1,
+      "avg_temp": 0.5012
+    },
+    {
+      "hr": 23,
+      "obs_hours": 473,
+      "avg_cnt": 75.12,
+      "max_cnt": 160,
+      "min_cnt": 1,
+      "avg_temp": 0.4951
+    },
+    {
+      "hr": 3,
+      "obs_hours": 477,
+      "avg_cnt": 75.09,
+      "max_cnt": 203,
+      "min_cnt": 1,
+      "avg_temp": 0.5044
+    },
+    {
+      "hr": 21,
+      "obs_hours": 490,
+      "avg_cnt": 74.24,
+      "max_cnt": 171,
+      "min_cnt": 1,
+      "avg_temp": 0.4934
+    },
+    {
+      "hr": 5,
+      "obs_hours": 476,
+      "avg_cnt": 74.21,
+      "max_cnt": 175,
+      "min_cnt": 1,
+      "avg_temp": 0.4991
+    }
+  ],
+  "independent_verification_sample": [
+    {
+      "hr": 17,
+      "spark_obs_hours": 471,
+      "python_obs_hours": 471,
+      "spark_avg_cnt": 262.26,
+      "python_avg_cnt": 262.26,
+      "diff_avg_cnt": 0.0,
+      "status": "PASS"
+    },
+    {
+      "hr": 18,
+      "spark_obs_hours": 473,
+      "python_obs_hours": 473,
+      "spark_avg_cnt": 261.64,
+      "python_avg_cnt": 261.64,
+      "diff_avg_cnt": 0.0,
+      "status": "PASS"
+    },
+    {
+      "hr": 5,
+      "spark_obs_hours": 476,
+      "python_obs_hours": 476,
+      "spark_avg_cnt": 74.21,
+      "python_avg_cnt": 74.21,
+      "diff_avg_cnt": 0.0,
+      "status": "PASS"
+    }
+  ],
+  "all_24_hours_verified": true
+}
