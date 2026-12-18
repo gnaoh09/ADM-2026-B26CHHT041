@@ -1,7 +1,7 @@
 # ADM-2026-B26CHHT041 — Khai phá dữ liệu nâng cao (INT4332)
 
 - **Học viên:** Nguyễn Lê Hoàng — Mã HV: `B26CHHT041`
-- **Lớp / Ngành:** `M26QT03KH03` — Cao học Hệ thống thông tin (HTTT)
+- **Lớp / Ngành:** `M26CQHT03-B` — Cao học Hệ thống thông tin (HTTT)
 - **Giảng viên:** TS. Nguyễn Tất Thắng — Học viện Công nghệ Bưu chính Viễn thông (PTIT)
 - **Kho lưu trữ:** `https://github.com/gnaoh09/ADM-2026-B26CHHT041`
 
